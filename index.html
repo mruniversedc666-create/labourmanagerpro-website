@@ -39,7 +39,11 @@
   <div style="background:rgb(214, 211, 211); margin:10% auto; padding:20px; width:60%; border-radius:10px; position:relative; color:black;">
     <span onclick="document.getElementById('infoModal').style.display='none'" style="cursor:pointer; font-size:30px; position:absolute; top:10px; right:20px;">&times;</span>
     <div id="modal-text"></div>
-  </div>
+  </div><!-- New Slide -->
+<div id="slide-3" class="slide-background">
+    <h2>Project Roadmap</h2>
+    <p>This slide continues from the previous one.</p>
+</div>
 </div>
 
 <script>
@@ -97,7 +101,34 @@ function showInfo(page) {
     document.getElementById("modal-text").innerHTML = content[page];
     document.getElementById("infoModal").style.display = "block";
 }
+function openPopup() {
+    document.getElementById("myPopup").style.display = "block";
+}
+function closePopup() {
+    document.getElementById("myPopup").style.display = "none";
+}
 </script>
+<!-- Scrollable Section -->
+<div class="scrollable-container">
+    <h3>THANK YOU</h3>
+    <p3>thank you to visit our platform we appriciate your interest</p3>
+    <H3> GIVE FEEDBACK</H3>
+    <p3>we value your feedback and suggestions to improve our services</p3>
+    <H3> CONTACT US</H3>
+    <p3>for any queries or support please reach out to us at
 
+    <strong>
+        
+</div>
+
+<!-- Sticky Pop-up/Action Button -->
+<button class="sticky-button" onclick="openPopup()">Get in Touch</button>
+</div>
+
+<!-- Footer with Individual URLs -->
+<footer>
+    <a href="https://labourmanager.in/privacy">Privacy Policy</a> | 
+    <a href="https://labourmanager.in/terms">Terms of Service</a>
+</footer>
 </body>
 </html>

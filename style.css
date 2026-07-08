@@ -71,4 +71,18 @@ header {
     top: 10px; right: 20px;
     font-size: 30px;
     cursor: pointer;
+}/* Scrollable Area */
+.scrollable-container {
+    height: 200px;
+    overflow-y: scroll;
+    border: 1px solid #556972;
+    padding: 10px;
+    margin: 20px 0;
+}
+#slide-2 {
+    background-image: url('C:/Users/DELL/labourmanagerpro-website/slid2.png'); /* Make sure the filename matches your file */
+    background-size: cover; /* This makes the image fill the whole slide */
+    background-position: center;
+    padding: 50px;
+    color: white; /* Use white text if your background is dark */
 }
