@@ -2,133 +2,42 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Labour Manager Pro</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Privacy Policy - Labour Manager</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 20px; }
+        h1 { color: #27ae60; }
+        .nav-links { margin-bottom: 20px; }
+    </style>
 </head>
 <body>
-
-<header>
-    <div class="logo">
-        <img src="logo.png" alt="Labour Manager Logo">
-    </div>
     <nav class="nav-links">
-        <a href="#" onclick="showInfo('privacy')">Privacy Policy</a>
-        <a href="#" onclick="showInfo('terms')">Terms & Conditions</a>
-        <a href="#" onclick="showInfo('refund')">Refund Policy</a>
-        <a href="#" onclick="showInfo('about')">About Us</a>
+        <!-- Pop-up link -->
+        <a href="#" onclick="alert('Privacy Policy Summary: We value your data security.'); return false;">Privacy Policy (Pop-up)</a>
+        | 
+        <!-- Direct link to the new file -->
+        <a href="privacy.html">Read Full Privacy Policy Page</a>
     </nav>
-    <div class="contact-info">
-        <p><strong>Contact:</strong> +91 637 622 8856</p>
-        <p><strong>Email:</strong> support@labourmanager.in</p>
-        <p><strong>Address:</strong> 302018, Tonk Road, Jaipur</p>
-    </div>
-</header>
 
-<section class="hero" style="text-align: center; padding: 50px;">
-    <h1>Workforce Management, Simplified.</h1>
-    <p>Manage your labour, track payments, and organize schedules easily.</p>
+    <h1>Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> July 8, 2026</p>
+    <p>Labour Manager respects your privacy.</p>
     
-    <!-- Your Download Button -->
-    <a href="https://play.google.com/store/apps/details?id=com.labourmanager.pro" target="_blank">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" style="width: 200px;">
-    </a>
-</section>
+    <ul>
+        <li>User account information (Name, Email, Mobile).</li>
+        <li>Worker performance logs, schedules, and details.</li>
+        <li>We do not store credit card details.</li>
+        <li>Data is used solely for app functionality and reporting.</li>
+        <li>Data is protected with industry-standard security measures.</li>
+        <li>We do not share personal information with third parties.</li>
+        <li>Users can request data deletion via the app or support.</li>
+        <li>Policy updates will be posted on this page.</li>
+        <li>We do not sell personal information to third parties.</li>
+    </ul> 
 
-<!-- The Modal Popup -->
-<div id="infoModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); backdrop-filter:blur(5px); z-index:1000;">
-  <div style="background:rgb(214, 211, 211); margin:10% auto; padding:20px; width:60%; border-radius:10px; position:relative; color:black;">
-    <span onclick="document.getElementById('infoModal').style.display='none'" style="cursor:pointer; font-size:30px; position:absolute; top:10px; right:20px;">&times;</span>
-    <div id="modal-text"></div>
-  </div><!-- New Slide -->
-<div id="slide-3" class="slide-background">
-    <h2>Project Roadmap</h2>
-    <p>This slide continues from the previous one.</p>
-</div>
-</div>
-
-<script>
-function showInfo(page) {
-    const content = {
-        privacy: `
-            <h1>Privacy Policy</h1>
-            <p><strong>Effective Date:</strong> July 8, 2026</p>
-            <ul>
-                <li>User account information (Name, Email, Mobile).</li>
-                <li>Worker performance logs, schedules, and details.</li>
-                <li>We do not store credit card details.</li>
-                <li>Data is used solely for app functionality and reporting.</li>
-                <li>Data is protected with industry-standard security measures.</li>
-                <li>We do not share personal information with third parties.</li>
-                <li>Users can request data deletion via the app or support.</li>
-                <li>Policy updates will be posted on this page.</li>
-                <li>We do not sell personal information to third parties.</li>
-                <li>Contact: support@labourmanager.com | 6376228856</li>
-            </ul>
-        `,
-        terms: `
-            <h1>Terms & Conditions</h1>
-            <p>1. You must be 18+ to use this service.</p>
-            <p>2. Subscription fees are billed monthly.</p>
-            <p>3. You are responsible for account security (OTP/Password).</p>
-            <p>4. No unlawful use allowed.</p>
-            <p>5. We reserve the right to terminate accounts for violations.</p>
-            <p>6. We are not liable for indirect damages.</p>
-            <p>7. Terms may change; continued use implies acceptance.</p>
-            
-        `,
-        refund: `
-            <h1>Refund Policy</h1>
-            <p>We do not offer refunds, but you can cancel your subscription at any time.</p>
-            <p>Refunds are not provided for partial months or unused services.</p>
-            <p>All subscription fees are non-refundable.</p>
-            <p>if subscription cancellation is requested, it will take effect at the end of the current billing cycle.</p>
-            <p>We reserve the right to modify this refund policy at any time.</p>
-            <p>if subscription is canclled before the end of the billing cycle, you will still have access until the end of that cycle.</p>
-            <p>If there is an issue, contact <strong>support@labourmanager.com</strong> within 14 days.</p>
-        `,
-        about: `
-            <h1>About Us</h1>
-            <p>Labour Manager Pro is designed to help businesses track their labour force and simplify operations.</p>
-
-            <p>Our mission is to provide an easy-to-use platform for managing workers, attendance, wages, and reports.</p>
-            <p>We are committed to protecting your data and ensuring a secure experience.</p>
-            <p>Contact us at <strong>support@labourmanager.com</strong> for any inquiries.</p>
-            <p>Our team is dedicated to continuous improvement and user satisfaction.</p>
-            
-        `
-    };
-    
-    document.getElementById("modal-text").innerHTML = content[page];
-    document.getElementById("infoModal").style.display = "block";
-}
-function openPopup() {
-    document.getElementById("myPopup").style.display = "block";
-}
-function closePopup() {
-    document.getElementById("myPopup").style.display = "none";
-}
-</script>
-<!-- Scrollable Section -->
-<div class="scrollable-container">
-    <h3>THANK YOU</h3>
-    <p3>thank you to visit our platform we appriciate your interest</p3>
-    <H3> GIVE FEEDBACK</H3>
-    <p3>we value your feedback and suggestions to improve our services</p3>
-    <H3> CONTACT US</H3>
-    <p3>for any queries or support please reach out to us at
-
-    <strong>
-        
-</div>
-
-<!-- Sticky Pop-up/Action Button -->
-<button class="sticky-button" onclick="openPopup()">Get in Touch</button>
-</div>
-
-<!-- Footer with Individual URLs -->
-<footer>
-    <a href="https://labourmanager.in/privacy">Privacy Policy</a> | 
-    <a href="https://labourmanager.in/terms">Terms of Service</a>
-</footer>
+    <h3>Contact Us</h3>
+    <p><strong>Company:</strong> Labour Manager<br>
+    <strong>Email:</strong> support@labourmanager.com<br>
+    <strong>Phone:</strong> 6376228856<br>
+    <strong>Address:</strong> 302018 Durgapura, Tonk Road, Jaipur, Rajasthan</p>
 </body>
 </html>
