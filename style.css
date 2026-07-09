@@ -1,88 +1,42 @@
-/* Basic Reset */
-body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+/* General Layout */
+body { margin: 0; font-family: sans-serif; }
+.section { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; background-size: cover; background-position: center; }
 
-/* Header Layout */
-header {
-    display: flex;
-    justify-content: space-between; /* Spreads items apart */
-    align-items: center;            /* Centers items vertically */
-    padding: 20px 50px;
-    background: #ffffff;
-    border-bottom: 2px solid #f0f0f0;
-}
-
-/* Logo */
-.logo img { height: 70px; width: auto; }
-
-/* Navigation Links */
-.nav-links a {
-    margin: 0 15px;
-    text-decoration: none;
-    color: #333;
-    font-weight: 600;
-    font-size: 14px;
-}
-
-.nav-links a:hover { color: #27ae60; } /* Green color on hover */
-
-/* Right Side Info (Contact & Address) */
-.contact-info {
-    font-size: 13px;
-    color: #555;
-    text-align: right;
-}
+/* Header */
+header { display: flex; align-items: center; padding: 15px 30px; background: white; position: fixed; width: 100%; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.logo { display: flex; align-items: center; }
+.logo img { height: 50px; margin-right: 15px; }
+.logo h2 { color: #494d4a; margin: 0; }
+nav { margin-left: auto; display: flex; gap: 20px; padding-right: 40px; }
+nav a { text-decoration: none; color: #333; font-weight: bold; }
 
 /* Hero Section */
-.hero {
-    height: 450px;
-    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-align: center;
-}
+.hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('slid2.png'); }
 
-.hero h1 { font-size: 3rem; margin: 0; }/* The modal container */
-.modal {
-    display: none; /* Hidden by default */
+/* Popups */
+.modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); justify-content: center; align-items: center; }
+.modal-content { background: white; padding: 20px; width: 80%; max-width: 500px; color: black; border-radius: 10px; }
+
+/* Footer */
+footer { position: fixed; bottom: 50px; left: 10px; color: #f6f2f2; font-size: 0.9rem; }
+footer {
     position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
-    backdrop-filter: blur(5px); /* This creates the blur */
-    z-index: 1000;
-}
-
-/* The popup box */
-.modal-content {
-    background: white;
-    margin: 10% auto;
-    padding: 20px;
-    width: 60%;
-    border-radius: 10px;
-    position: relative;
-}
-
-.close-btn {
-    position: absolute;
-    top: 10px; right: 20px;
-    font-size: 30px;
-    cursor: pointer;
-}/* Scrollable Area */
-.scrollable-container {
-    height: 200px;
-    overflow-y: scroll;
-    border: 1px solid #556972;
+    bottom: 10px;
+    left: 10px;
+    color: #555;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.8);
     padding: 10px;
-    margin: 20px 0;
+    border-radius: 5px;
 }
-#slide-2 {
-    background-image: url('C:/Users/DELL/labourmanagerpro-website/slid2.png'); /* Make sure the filename matches your file */
-    background-size: cover; /* This makes the image fill the whole slide */
-    background-position: center;
-    padding: 50px;
-    color: white; /* Use white text if your background is dark */
+
+.footer-links a {
+    color: #27ae60;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
 }
